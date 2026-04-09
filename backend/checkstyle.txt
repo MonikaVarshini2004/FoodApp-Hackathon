@@ -1,0 +1,264 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.hackathon:foodapp >------------------------
+[INFO] Building foodapp 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- checkstyle:3.6.0:check (default-cli) @ foodapp ---
+[INFO] There are 242 errors reported by Checkstyle 9.3 with sun_checks.xml ruleset.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[1] (javadoc) JavadocPackage: Missing package-info.java file.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[21,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[24,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[27,5] (design) DesignForExtension: Class 'JwtAuthenticationFilter' looks like designed for extension (can be subclassed), but the method 'doFilterInternal' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'JwtAuthenticationFilter' final or making the method 'doFilterInternal' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[28] (sizes) LineLength: Line is longer than 80 characters (found 118).
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[28,37] (misc) FinalParameters: Parameter request should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[28,65] (misc) FinalParameters: Parameter response should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[28,95] (misc) FinalParameters: Parameter filterChain should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[36,45] (coding) MagicNumber: '7' is a magic number.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[40] (sizes) LineLength: Line is longer than 80 characters (found 89).
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[44] (sizes) LineLength: Line is longer than 80 characters (found 97).
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[45] (sizes) LineLength: Line is longer than 80 characters (found 91).
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[48] (sizes) LineLength: Line is longer than 80 characters (found 104).
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[50] (sizes) LineLength: Line is longer than 80 characters (found 97).
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtAuthenticationFilter.java:[55] (regexp) RegexpSingleline: Line has trailing spaces.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[19] (sizes) LineLength: Line is longer than 80 characters (found 105).
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[20] (sizes) LineLength: Line is longer than 80 characters (found 86).
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[20,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[23,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[25,5] (design) DesignForExtension: Class 'JwtUtil' looks like designed for extension (can be subclassed), but the method 'extractUsername' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'JwtUtil' final or making the method 'extractUsername' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[25,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[25,35] (misc) FinalParameters: Parameter token should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[29,5] (design) DesignForExtension: Class 'JwtUtil' looks like designed for extension (can be subclassed), but the method 'extractExpiration' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'JwtUtil' final or making the method 'extractExpiration' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[29,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[29,35] (misc) FinalParameters: Parameter token should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[33] (sizes) LineLength: Line is longer than 80 characters (found 81).
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[33,5] (design) DesignForExtension: Class 'JwtUtil' looks like designed for extension (can be subclassed), but the method 'extractClaim' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'JwtUtil' final or making the method 'extractClaim' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[33,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[33,31] (misc) FinalParameters: Parameter token should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[33,45] (misc) FinalParameters: Parameter claimsResolver should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[38,37] (misc) FinalParameters: Parameter token should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[39] (sizes) LineLength: Line is longer than 80 characters (found 102).
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[42,36] (misc) FinalParameters: Parameter token should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[46,5] (design) DesignForExtension: Class 'JwtUtil' looks like designed for extension (can be subclassed), but the method 'generateToken' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'JwtUtil' final or making the method 'generateToken' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[46,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[46,33] (misc) FinalParameters: Parameter username should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[51,32] (misc) FinalParameters: Parameter claims should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[51,60] (misc) FinalParameters: Parameter subject should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[56] (sizes) LineLength: Line is longer than 80 characters (found 86).
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[61,5] (design) DesignForExtension: Class 'JwtUtil' looks like designed for extension (can be subclassed), but the method 'validateToken' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'JwtUtil' final or making the method 'validateToken' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[61,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[61,34] (misc) FinalParameters: Parameter token should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[61,48] (misc) FinalParameters: Parameter userDetails should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\JwtUtil.java:[63] (sizes) LineLength: Line is longer than 80 characters (found 86).
+[ERROR] src\main\java\com\hackathon\foodapp\config\SecurityConfig.java:[23] (sizes) LineLength: Line is longer than 80 characters (found 81).
+[ERROR] src\main\java\com\hackathon\foodapp\config\SecurityConfig.java:[27] (sizes) LineLength: Line is longer than 80 characters (found 82).
+[ERROR] src\main\java\com\hackathon\foodapp\config\SecurityConfig.java:[35,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\config\SecurityConfig.java:[38,5] (design) DesignForExtension: Class 'SecurityConfig' looks like designed for extension (can be subclassed), but the method 'securityFilterChain' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'SecurityConfig' final or making the method 'securityFilterChain' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\config\SecurityConfig.java:[38,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\config\SecurityConfig.java:[39] (sizes) LineLength: Line is longer than 80 characters (found 88).
+[ERROR] src\main\java\com\hackathon\foodapp\config\SecurityConfig.java:[39,52] (misc) FinalParameters: Parameter http should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\config\SecurityConfig.java:[42] (sizes) LineLength: Line is longer than 80 characters (found 105).
+[ERROR] src\main\java\com\hackathon\foodapp\config\SecurityConfig.java:[50] (sizes) LineLength: Line is longer than 80 characters (found 98).
+[ERROR] src\main\java\com\hackathon\foodapp\config\SecurityConfig.java:[54,5] (design) DesignForExtension: Class 'SecurityConfig' looks like designed for extension (can be subclassed), but the method 'passwordEncoder' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'SecurityConfig' final or making the method 'passwordEncoder' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\config\SecurityConfig.java:[54,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\AuthController.java:[1] (javadoc) JavadocPackage: Missing package-info.java file.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\AuthController.java:[7,47] (imports) AvoidStarImport: Using the '.*' form of import should be avoided - org.springframework.web.bind.annotation.*.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\AuthController.java:[15] (sizes) LineLength: Line is longer than 80 characters (found 83).
+[ERROR] src\main\java\com\hackathon\foodapp\controller\AuthController.java:[23,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\AuthController.java:[26,5] (design) DesignForExtension: Class 'AuthController' looks like designed for extension (can be subclassed), but the method 'register' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'AuthController' final or making the method 'register' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\AuthController.java:[26,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\AuthController.java:[27] (sizes) LineLength: Line is longer than 80 characters (found 90).
+[ERROR] src\main\java\com\hackathon\foodapp\controller\AuthController.java:[27,44] (misc) FinalParameters: Parameter request should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\AuthController.java:[31,5] (design) DesignForExtension: Class 'AuthController' looks like designed for extension (can be subclassed), but the method 'login' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'AuthController' final or making the method 'login' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\AuthController.java:[31,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\AuthController.java:[32] (sizes) LineLength: Line is longer than 80 characters (found 99).
+[ERROR] src\main\java\com\hackathon\foodapp\controller\AuthController.java:[32,56] (misc) FinalParameters: Parameter request should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[7,47] (imports) AvoidStarImport: Using the '.*' form of import should be avoided - org.springframework.web.bind.annotation.*.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[20,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[25,5] (design) DesignForExtension: Class 'OrderController' looks like designed for extension (can be subclassed), but the method 'placeOrder' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'OrderController' final or making the method 'placeOrder' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[25,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[26] (sizes) LineLength: Line is longer than 80 characters (found 87).
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[26,45] (misc) FinalParameters: Parameter payload should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[28] (sizes) LineLength: Line is longer than 80 characters (found 93).
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[33,5] (design) DesignForExtension: Class 'OrderController' looks like designed for extension (can be subclassed), but the method 'getOrdersByUser' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'OrderController' final or making the method 'getOrdersByUser' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[33,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[34] (sizes) LineLength: Line is longer than 80 characters (found 83).
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[34,56] (misc) FinalParameters: Parameter userId should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[39,5] (design) DesignForExtension: Class 'OrderController' looks like designed for extension (can be subclassed), but the method 'getOrderById' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'OrderController' final or making the method 'getOrderById' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[39,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[40,47] (misc) FinalParameters: Parameter id should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[45,5] (design) DesignForExtension: Class 'OrderController' looks like designed for extension (can be subclassed), but the method 'updateStatus' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'OrderController' final or making the method 'updateStatus' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[45,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[46] (sizes) LineLength: Line is longer than 80 characters (found 109).
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[46,47] (misc) FinalParameters: Parameter id should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[46,70] (misc) FinalParameters: Parameter body should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\OrderController.java:[47] (sizes) LineLength: Line is longer than 80 characters (found 84).
+[ERROR] src\main\java\com\hackathon\foodapp\controller\RestaurantController.java:[7,47] (imports) AvoidStarImport: Using the '.*' form of import should be avoided - org.springframework.web.bind.annotation.*.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\RestaurantController.java:[19,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\RestaurantController.java:[22,5] (design) DesignForExtension: Class 'RestaurantController' looks like designed for extension (can be subclassed), but the method 'getAllRestaurants' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'RestaurantController' final or making the method 'getAllRestaurants' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\RestaurantController.java:[22,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\RestaurantController.java:[27,5] (design) DesignForExtension: Class 'RestaurantController' looks like designed for extension (can be subclassed), but the method 'getRestaurantById' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'RestaurantController' final or making the method 'getRestaurantById' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\RestaurantController.java:[27,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\controller\RestaurantController.java:[28] (sizes) LineLength: Line is longer than 80 characters (found 83).
+[ERROR] src\main\java\com\hackathon\foodapp\controller\RestaurantController.java:[28,60] (misc) FinalParameters: Parameter id should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\AuthDTO.java:[1] (javadoc) JavadocPackage: Missing package-info.java file.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\AuthDTO.java:[8] (javadoc) JavadocStyle: First sentence should end with a period.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\AuthDTO.java:[15,9] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\AuthDTO.java:[16,9] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\AuthDTO.java:[24,9] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\AuthDTO.java:[25,9] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\AuthDTO.java:[26,9] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\AuthDTO.java:[31,9] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\AuthDTO.java:[32,9] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\AuthDTO.java:[33,9] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\MenuItemDTO.java:[8] (javadoc) JavadocStyle: First sentence should end with a period.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\MenuItemDTO.java:[16,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\MenuItemDTO.java:[17,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\MenuItemDTO.java:[18,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\MenuItemDTO.java:[19,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\RestaurantDTO.java:[19,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\RestaurantDTO.java:[20,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\RestaurantDTO.java:[21,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\dto\RestaurantDTO.java:[22,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\exception\GlobalExceptionHandler.java:[1] (javadoc) JavadocPackage: Missing package-info.java file.
+[ERROR] src\main\java\com\hackathon\foodapp\exception\GlobalExceptionHandler.java:[17] (sizes) LineLength: Line is longer than 80 characters (found 82).
+[ERROR] src\main\java\com\hackathon\foodapp\exception\GlobalExceptionHandler.java:[18] (sizes) LineLength: Line is longer than 80 characters (found 82).
+[ERROR] src\main\java\com\hackathon\foodapp\exception\GlobalExceptionHandler.java:[25,5] (design) DesignForExtension: Class 'GlobalExceptionHandler' looks like designed for extension (can be subclassed), but the method 'handleRuntimeException' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'GlobalExceptionHandler' final or making the method 'handleRuntimeException' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\exception\GlobalExceptionHandler.java:[25,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\exception\GlobalExceptionHandler.java:[26] (sizes) LineLength: Line is longer than 80 characters (found 92).
+[ERROR] src\main\java\com\hackathon\foodapp\exception\GlobalExceptionHandler.java:[26,71] (misc) FinalParameters: Parameter ex should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\exception\GlobalExceptionHandler.java:[35,5] (design) DesignForExtension: Class 'GlobalExceptionHandler' looks like designed for extension (can be subclassed), but the method 'handleGeneralException' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'GlobalExceptionHandler' final or making the method 'handleGeneralException' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\exception\GlobalExceptionHandler.java:[35,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\exception\GlobalExceptionHandler.java:[36] (sizes) LineLength: Line is longer than 80 characters (found 85).
+[ERROR] src\main\java\com\hackathon\foodapp\exception\GlobalExceptionHandler.java:[36,71] (misc) FinalParameters: Parameter ex should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\model\MenuItem.java:[1] (javadoc) JavadocPackage: Missing package-info.java file.
+[ERROR] src\main\java\com\hackathon\foodapp\model\MenuItem.java:[3,27] (imports) AvoidStarImport: Using the '.*' form of import should be avoided - jakarta.persistence.*.
+[ERROR] src\main\java\com\hackathon\foodapp\model\MenuItem.java:[4,14] (imports) AvoidStarImport: Using the '.*' form of import should be avoided - lombok.*.
+[ERROR] src\main\java\com\hackathon\foodapp\model\MenuItem.java:[9] (regexp) RegexpSingleline: Line has trailing spaces.
+[ERROR] src\main\java\com\hackathon\foodapp\model\MenuItem.java:[21,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\MenuItem.java:[25,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\MenuItem.java:[28,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\MenuItem.java:[30,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\MenuItem.java:[32,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Order.java:[3,27] (imports) AvoidStarImport: Using the '.*' form of import should be avoided - jakarta.persistence.*.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Order.java:[4,14] (imports) AvoidStarImport: Using the '.*' form of import should be avoided - lombok.*.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Order.java:[11] (regexp) RegexpSingleline: Line has trailing spaces.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Order.java:[25,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Order.java:[29,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Order.java:[33,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Order.java:[35,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Order.java:[37,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Order.java:[39,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Order.java:[42,5] (design) DesignForExtension: Class 'Order' looks like designed for extension (can be subclassed), but the method 'onCreate' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'Order' final or making the method 'onCreate' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\model\OrderItem.java:[3,27] (imports) AvoidStarImport: Using the '.*' form of import should be avoided - jakarta.persistence.*.
+[ERROR] src\main\java\com\hackathon\foodapp\model\OrderItem.java:[4,14] (imports) AvoidStarImport: Using the '.*' form of import should be avoided - lombok.*.
+[ERROR] src\main\java\com\hackathon\foodapp\model\OrderItem.java:[20,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\OrderItem.java:[24,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\OrderItem.java:[28,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\OrderItem.java:[32,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Restaurant.java:[3,27] (imports) AvoidStarImport: Using the '.*' form of import should be avoided - jakarta.persistence.*.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Restaurant.java:[4,14] (imports) AvoidStarImport: Using the '.*' form of import should be avoided - lombok.*.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Restaurant.java:[10] (regexp) RegexpSingleline: Line has trailing spaces.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Restaurant.java:[22,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Restaurant.java:[26,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Restaurant.java:[29,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\Restaurant.java:[31] (sizes) LineLength: Line is longer than 80 characters (found 90).
+[ERROR] src\main\java\com\hackathon\foodapp\model\Restaurant.java:[31,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\User.java:[3,27] (imports) AvoidStarImport: Using the '.*' form of import should be avoided - jakarta.persistence.*.
+[ERROR] src\main\java\com\hackathon\foodapp\model\User.java:[4,14] (imports) AvoidStarImport: Using the '.*' form of import should be avoided - lombok.*.
+[ERROR] src\main\java\com\hackathon\foodapp\model\User.java:[9] (regexp) RegexpSingleline: Line has trailing spaces.
+[ERROR] src\main\java\com\hackathon\foodapp\model\User.java:[11] (regexp) RegexpSingleline: Line has trailing spaces.
+[ERROR] src\main\java\com\hackathon\foodapp\model\User.java:[12] (regexp) RegexpSingleline: Line has trailing spaces.
+[ERROR] src\main\java\com\hackathon\foodapp\model\User.java:[12] (sizes) LineLength: Line is longer than 80 characters (found 90).
+[ERROR] src\main\java\com\hackathon\foodapp\model\User.java:[13] (sizes) LineLength: Line is longer than 80 characters (found 98).
+[ERROR] src\main\java\com\hackathon\foodapp\model\User.java:[24,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\User.java:[28,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\User.java:[31,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\User.java:[34,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\model\User.java:[37,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\MenuItemRepository.java:[1] (javadoc) JavadocPackage: Missing package-info.java file.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\MenuItemRepository.java:[9] (javadoc) JavadocStyle: First sentence should end with a period.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\MenuItemRepository.java:[14,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\MenuItemRepository.java:[15,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\OrderItemRepository.java:[9] (javadoc) JavadocStyle: First sentence should end with a period.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\OrderItemRepository.java:[14,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\OrderRepository.java:[9] (javadoc) JavadocStyle: First sentence should end with a period.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\OrderRepository.java:[14,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\OrderRepository.java:[15,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\OrderRepository.java:[16,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\RestaurantRepository.java:[8] (javadoc) JavadocStyle: First sentence should end with a period.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\RestaurantRepository.java:[13,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\UserRepository.java:[11] (regexp) RegexpSingleline: Line has trailing spaces.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\UserRepository.java:[14] (regexp) RegexpSingleline: Line has trailing spaces.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\UserRepository.java:[14] (sizes) LineLength: Line is longer than 80 characters (found 81).
+[ERROR] src\main\java\com\hackathon\foodapp\repository\UserRepository.java:[15] (regexp) RegexpSingleline: Line has trailing spaces.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\UserRepository.java:[20,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\UserRepository.java:[21,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\UserRepository.java:[22,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\repository\UserRepository.java:[23,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\AuthService.java:[1] (javadoc) JavadocPackage: Missing package-info.java file.
+[ERROR] src\main\java\com\hackathon\foodapp\service\AuthService.java:[18,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\AuthService.java:[21,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\AuthService.java:[24,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\AuthService.java:[27,5] (design) DesignForExtension: Class 'AuthService' looks like designed for extension (can be subclassed), but the method 'register' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'AuthService' final or making the method 'register' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\service\AuthService.java:[27,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\AuthService.java:[27,28] (misc) FinalParameters: Parameter request should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\service\AuthService.java:[46,5] (design) DesignForExtension: Class 'AuthService' looks like designed for extension (can be subclassed), but the method 'login' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'AuthService' final or making the method 'login' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\service\AuthService.java:[46,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\AuthService.java:[46,40] (misc) FinalParameters: Parameter request should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\service\AuthService.java:[50] (sizes) LineLength: Line is longer than 80 characters (found 82).
+[ERROR] src\main\java\com\hackathon\foodapp\service\CustomUserDetailsService.java:[15,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\CustomUserDetailsService.java:[18,5] (design) DesignForExtension: Class 'CustomUserDetailsService' looks like designed for extension (can be subclassed), but the method 'loadUserByUsername' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'CustomUserDetailsService' final or making the method 'loadUserByUsername' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\service\CustomUserDetailsService.java:[19] (sizes) LineLength: Line is longer than 80 characters (found 93).
+[ERROR] src\main\java\com\hackathon\foodapp\service\CustomUserDetailsService.java:[19,43] (misc) FinalParameters: Parameter username should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\service\CustomUserDetailsService.java:[21] (sizes) LineLength: Line is longer than 80 characters (found 111).
+[ERROR] src\main\java\com\hackathon\foodapp\service\CustomUserDetailsService.java:[23] (sizes) LineLength: Line is longer than 80 characters (found 102).
+[ERROR] src\main\java\com\hackathon\foodapp\service\CustomUserDetailsService.java:[24] (sizes) LineLength: Line is longer than 80 characters (found 96).
+[ERROR] src\main\java\com\hackathon\foodapp\service\CustomUserDetailsService.java:[28] (sizes) LineLength: Line is longer than 80 characters (found 87).
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[21] (regexp) RegexpSingleline: Line has trailing spaces.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[22] (regexp) RegexpSingleline: Line has trailing spaces.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[22] (sizes) LineLength: Line is longer than 80 characters (found 83).
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[28,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[31,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[34,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[41] (javadoc) JavadocMethod: @return tag should be present and have description.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[41,29] (misc) FinalParameters: Parameter userId should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[41,34] (javadoc) JavadocMethod: Expected @param tag for 'userId'.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[41,42] (misc) FinalParameters: Parameter items should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[41,69] (javadoc) JavadocMethod: Expected @param tag for 'items'.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[57] (sizes) LineLength: Line is longer than 80 characters (found 98).
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[73,5] (design) DesignForExtension: Class 'OrderService' looks like designed for extension (can be subclassed), but the method 'getOrdersByUser' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'OrderService' final or making the method 'getOrdersByUser' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[73,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[73,40] (misc) FinalParameters: Parameter userId should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[77,5] (design) DesignForExtension: Class 'OrderService' looks like designed for extension (can be subclassed), but the method 'getOrderById' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'OrderService' final or making the method 'getOrderById' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[77,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[77,31] (misc) FinalParameters: Parameter orderId should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[82,5] (design) DesignForExtension: Class 'OrderService' looks like designed for extension (can be subclassed), but the method 'updateStatus' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'OrderService' final or making the method 'updateStatus' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[82,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[82,31] (misc) FinalParameters: Parameter orderId should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\service\OrderService.java:[82,45] (misc) FinalParameters: Parameter status should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\service\RestaurantService.java:[19,5] (javadoc) JavadocVariable: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\RestaurantService.java:[22,5] (design) DesignForExtension: Class 'RestaurantService' looks like designed for extension (can be subclassed), but the method 'getAllRestaurants' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'RestaurantService' final or making the method 'getAllRestaurants' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\service\RestaurantService.java:[22,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\RestaurantService.java:[28,5] (design) DesignForExtension: Class 'RestaurantService' looks like designed for extension (can be subclassed), but the method 'getRestaurantById' does not have javadoc that explains how to do that safely. If class is not designed for extension consider making the class 'RestaurantService' final or making the method 'getRestaurantById' static/final/abstract/empty, or adding allowed annotation for the method.
+[ERROR] src\main\java\com\hackathon\foodapp\service\RestaurantService.java:[28,5] (javadoc) MissingJavadocMethod: Missing a Javadoc comment.
+[ERROR] src\main\java\com\hackathon\foodapp\service\RestaurantService.java:[28,44] (misc) FinalParameters: Parameter id should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\service\RestaurantService.java:[30] (sizes) LineLength: Line is longer than 80 characters (found 81).
+[ERROR] src\main\java\com\hackathon\foodapp\service\RestaurantService.java:[34,40] (misc) FinalParameters: Parameter restaurant should be final.
+[ERROR] src\main\java\com\hackathon\foodapp\service\RestaurantService.java:[39] (regexp) RegexpSingleline: Line has trailing spaces.
+[ERROR] src\main\java\com\hackathon\foodapp\service\RestaurantService.java:[39,62] (whitespace) OperatorWrap: '?' should be on a new line.
+[ERROR] src\main\resources\application.properties:[22] (regexp) RegexpSingleline: Line has trailing spaces.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.867 s
+[INFO] Finished at: 2026-04-08T12:01:46+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-checkstyle-plugin:3.6.0:check (default-cli) on project foodapp: You have 242 Checkstyle violations. -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

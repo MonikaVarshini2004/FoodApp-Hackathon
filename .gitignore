@@ -1,0 +1,32 @@
+# Git Ignore
+# Ignore build artifacts and dependencies
+
+# Backend (Java/Spring Boot)
+/backend/target/
+/backend/.mvn/
+/backend/*.jar
+/backend/*.war
+/backend/*.zip
+/backend/*.tar.gz
+/backend/*.rar
+/backend/*.log
+/backend/.settings/
+/backend/.project
+/backend/.classpath
+
+# Frontend (Node/React)
+**/node_modules/
+/frontend/dist/
+/frontend/build/
+/frontend/.env
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

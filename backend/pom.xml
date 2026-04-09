@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- PARENT: This tells Maven that our project inherits from Spring Boot's starter parent.
+         It provides default configurations, dependency versions, and plugin management.
+         Think of it as the "base template" for any Spring Boot project. -->
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>3.4.4</version>
+        <relativePath/>
+    </parent>
+
+    <!-- PROJECT INFO: These identify YOUR project uniquely in the Maven ecosystem.
+         groupId = your organization (like a package name)
+         artifactId = name of this specific project
+         version = current version of your app -->
+    <groupId>com.hackathon</groupId>
+    <artifactId>foodapp</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <name>foodapp</name>
+    <description>Food Ordering Application for Hackathon</description>
+
+    <properties>
+        <java.version>17</java.version>
+    </properties>
+
+    <!-- DEPENDENCIES: These are the external libraries our project needs.
+         Each "starter" bundles multiple related libraries together. -->
+    <dependencies>
+
+        <!-- Spring Web: Gives us the ability to create REST APIs (controllers, HTTP handling) -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+
+        <!-- Spring Data JPA: Provides the ORM (Object-Relational Mapping) layer.
+             It lets us interact with the database using Java objects instead of raw SQL queries.
+             JPA = Java Persistence API. Hibernate is the default implementation. -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-jpa</artifactId>
+        </dependency>
+
+        <!-- MySQL Driver: The JDBC driver that allows Java to connect to a MySQL database. -->
+        <dependency>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
+            <scope>runtime</scope>
+        </dependency>
+
+        <!-- Spring Security: Handles authentication (who are you?) and authorization (what can you do?).
+             Once added, ALL endpoints are secured by default - you need to configure what's open. -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-security</artifactId>
+        </dependency>
+
+        <!-- Spring Mail: For sending emails (registration confirmation, order updates). -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-mail</artifactId>
+        </dependency>
+
+        <!-- Lombok: A code generation tool that reduces boilerplate.
+             @Getter, @Setter, @NoArgsConstructor auto-generate getters, setters, constructors.
+             EVALUATOR TIP: Be ready to explain what Lombok does "behind the scenes". -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <optional>true</optional>
+        </dependency>
+
+        <!-- Spring Boot Test: For writing unit & integration tests. -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- JWT Dependencies -->
+        <dependency>
+            <groupId>io.jsonwebtoken</groupId>
+            <artifactId>jjwt-api</artifactId>
+            <version>0.11.5</version>
+        </dependency>
+        <dependency>
+            <groupId>io.jsonwebtoken</groupId>
+            <artifactId>jjwt-impl</artifactId>
+            <version>0.11.5</version>
+            <scope>runtime</scope>
+        </dependency>
+        <dependency>
+            <groupId>io.jsonwebtoken</groupId>
+            <artifactId>jjwt-jackson</artifactId>
+            <version>0.11.5</version>
+            <scope>runtime</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <configuration>
+                    <excludes>
+                        <exclude>
+                            <groupId>org.projectlombok</groupId>
+                            <artifactId>lombok</artifactId>
+                        </exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>
